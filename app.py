@@ -50,7 +50,7 @@ if st.button("⚡ Analizar e Inferir Rendimiento"):
     prediction = model.predict(input_imputed)[0]
     probability = model.predict_proba(input_imputed)[0][1]
 
-    st.markdown("---精神")
+    st.markdown("---")
     if prediction == 1:
         st.success("🎉 El vehículo está clasificado como **ALTO RENDIMIENTO**.")
     else:
